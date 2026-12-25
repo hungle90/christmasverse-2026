@@ -1,0 +1,21 @@
+{
+  "appName": "Christmasverse 2026",
+  "start": "Start",
+  "playNow": "Play Now",
+  "playAgain": "Play Again",
+  "pause": "Pause",
+  "resume": "Resume",
+  "restart": "Restart",
+  "save": "Save",
+  "reset": "Reset",
+  "undo": "Undo",
+  "share": "Share",
+  "close": "Close",
+  "returnToVillage": "Return to Christmas Village",
+  "score": "Score",
+  "highScore": "High Score",
+  "completed": "Completed",
+  "victory": "Victory",
+  "timeRemaining": "Time Remaining",
+  "loading": "Loading..."
+}

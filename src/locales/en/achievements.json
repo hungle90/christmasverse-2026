@@ -1,0 +1,13 @@
+{
+  "title": "Achievements & Badges",
+  "certificateTitle": "Certificate of Wonder",
+  "starsLabel": "Magical Stars",
+  "badges": {
+    "first-spark": "First Spark",
+    "explorer": "Explorer",
+    "winter-artist": "Winter Artist",
+    "arcade-star": "Arcade Champion",
+    "star-collector": "Star Collector",
+    "legend": "Christmas Legend"
+  }
+}

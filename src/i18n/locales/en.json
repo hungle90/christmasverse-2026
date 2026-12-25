@@ -1,0 +1,598 @@
+{
+  "app": {
+    "name": "Christmasverse 2026",
+    "tagline": "24 original mini-games & creative winter experiences",
+    "badge": "2026 Edition · WebGPU + WebGL"
+  },
+  "nav": {
+    "hub": "Universe",
+    "cards": "Cards",
+    "collection": "Collection",
+    "settings": "Settings",
+    "backToHub": "Back to Universe"
+  },
+  "hero": {
+    "title": "A Starlit Universe of 24 Winter Wonders",
+    "subtitle": "Explore original mini-games, procedural art studios, and cozy festive worlds — crafted to run seamlessly on desktop and mobile with zero paid APIs.",
+    "exploreCta": "Explore 24 Experiences",
+    "settingsCta": "Configure Experience",
+    "rendererLabel": "Renderer",
+    "progressLabel": "Progress"
+  },
+  "filters": {
+    "all": "All",
+    "arcade": "Arcade",
+    "creative": "Creative",
+    "puzzle": "Puzzle",
+    "ambient": "Ambient",
+    "searchPlaceholder": "Search experiences..."
+  },
+  "card": {
+    "day": "Day {{day}}",
+    "open": "Enter",
+    "visited": "Visited",
+    "completed": "Completed",
+    "bestScore": "Best: {{score}}",
+    "webgpu": "WebGPU",
+    "status": {
+      "planned": "Blueprint Ready",
+      "prototype": "Prototype",
+      "ready": "Playable"
+    }
+  },
+  "difficulty": {
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "sandbox": "Sandbox"
+  },
+  "experience": {
+    "notFoundTitle": "Experience Not Found",
+    "notFoundDesc": "We could not find this experience in Christmasverse 2026.",
+    "phaseNoticeTitle": "Foundation Shell Ready — Gameplay Scheduled",
+    "phaseNoticeBody": "This experience already has its own URL, lazy module slot, LocalStorage progress record, and isolated error boundary. Full interactive gameplay will be added in upcoming phases.",
+    "sdkTitle": "Shared Game SDK Snapshot",
+    "sdkVisited": "Visited",
+    "sdkPlayCount": "Visits",
+    "sdkBestScore": "Best Score",
+    "sdkBackend": "Active Backend",
+    "sdkQuality": "Graphics Quality",
+    "sdkMotion": "Reduced Motion",
+    "markComplete": "Test Complete + Save",
+    "playChime": "Test SDK Chime",
+    "resetThis": "Reset This Progress",
+    "shareUrl": "Independent URL",
+    "prev": "Previous",
+    "next": "Next",
+    "yes": "Yes",
+    "no": "No",
+    "none": "—"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Customize language, rendering backend, audio, motion, and local player data.",
+    "language": {
+      "title": "Language",
+      "desc": "Choose between English and Vietnamese."
+    },
+    "renderer": {
+      "title": "Graphics Backend",
+      "desc": "Use WebGPU automatically when supported, with seamless WebGL fallback.",
+      "auto": "Auto (WebGPU → WebGL)",
+      "webgpu": "Prefer WebGPU",
+      "webgl": "Force WebGL",
+      "detected": "Active backend",
+      "reason": "Fallback status"
+    },
+    "quality": {
+      "title": "Visual Quality",
+      "desc": "Adjust 3D particle density and rendering budget.",
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High"
+    },
+    "audio": {
+      "title": "Audio & Chimes",
+      "desc": "Original synthesized Web Audio cues with zero external audio files.",
+      "mute": "Mute Audio",
+      "unmute": "Unmute Audio",
+      "volume": "Volume",
+      "test": "Play Chime"
+    },
+    "motion": {
+      "title": "Reduced Motion",
+      "desc": "Pause background 3D motion and soften UI animations.",
+      "enabled": "On",
+      "disabled": "Off"
+    },
+    "data": {
+      "title": "Local Progress Data",
+      "desc": "Progress is stored exclusively in your browser's LocalStorage.",
+      "stats": "{{visited}} visited · {{completed}} completed of 24",
+      "resetProgress": "Reset All Progress",
+      "resetSettings": "Reset Settings",
+      "resetDone": "Local data cleared."
+    }
+  },
+  "errors": {
+    "globalTitle": "Something went unexpectedly frosty",
+    "globalBody": "An unexpected error occurred in the application shell. You can try reloading or returning to the hub.",
+    "experienceTitle": "This experience paused safely",
+    "experienceBody": "An isolated error occurred inside this experience. The rest of Christmasverse 2026 is unaffected.",
+    "contextLostTitle": "3D graphics context paused",
+    "contextLostBody": "The GPU context was interrupted. Reload the scene or switch to WebGL fallback in Settings.",
+    "retry": "Try Again",
+    "reload": "Reload Page",
+    "home": "Return to Hub"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Lost in the Snowdrift",
+    "body": "The page you are looking for does not exist in Christmasverse 2026.",
+    "cta": "Back to Universe"
+  },
+  "footer": {
+    "credit": "Christmasverse 2026 — Original interactive winter universe.",
+    "privacy": "Zero paid APIs · Progress stored locally in your browser."
+  },
+  "extra": {
+    "sleighRush": {
+      "tutorial": "Tap, click, or press Space/Up to keep your sleigh flying between frosted chimneys!",
+      "summary": "Score: {{score}} points"
+    },
+    "snowflake": {
+      "hint": "Tune symmetry, recursion depth, angle, and color to craft your unique ice crystal.",
+      "symmetry": "Symmetry Arms",
+      "depth": "Branch Depth",
+      "angle": "Branch Angle",
+      "randomize": "New Pattern"
+    },
+    "lanternDrift": {
+      "hint": "Tap anywhere on the twilight river to release a glowing floating lantern.",
+      "count": "{{count}} lanterns drifting"
+    },
+    "express": {
+      "tutorial": "Switch the active track (1, 2, or 3) to match the color of each incoming holiday train!",
+      "summary": "Final score: {{score}}",
+      "track": "Track {{num}}"
+    },
+    "cookie": {
+      "tutorial": "Tap the matching lane button (1, 2, or 3) as cookies reach the bottom baking bar!",
+      "summary": "Baked score: {{score}}"
+    },
+    "sort": {
+      "tutorial": "Sort each incoming holiday toy into its matching gift crate as fast as you can!",
+      "summary": "Sorted score: {{score}}",
+      "crates": {
+        "plush": "Plush",
+        "music": "Music",
+        "magic": "Magic"
+      }
+    }
+  },
+  "collection": {
+    "title": "My Collection & Progress",
+    "subtitle": "Track your local Christmasverse 2026 profile, stars, ornaments, badges, and personal tree.",
+    "displayName": "Display Name",
+    "progressTitle": "{{count}} of 24 completed",
+    "localNote": "Saved locally in versioned browser storage — no account required and no global leaderboards.",
+    "downloadCert": "Certificate PNG",
+    "myTree": "My Christmas Tree",
+    "clearTree": "Clear Tree",
+    "treeHint": "Select an earned ornament on the right, then tap the tree to hang it!",
+    "ornamentsTitle": "Collectible Ornaments (24)",
+    "badgesTitle": "Achievement Badges",
+    "recentTitle": "Recently Played & Best Scores",
+    "emptyRecent": "Visit or complete any experience to see your history here.",
+    "confirmReset": "Confirm Reset",
+    "badges": {
+      "first-spark": "First Spark",
+      "explorer": "Explorer",
+      "winter-artist": "Winter Artist",
+      "arcade-star": "Arcade Champion",
+      "star-collector": "Star Collector",
+      "legend": "Christmas Legend"
+    }
+  },
+  "greeting": {
+    "title": "Greeting Card Studio",
+    "subtitle": "Create, personalize, download PNG, or share a bilingual card URL that works on any device.",
+    "language": "Card Language",
+    "recipient": "Recipient Name",
+    "sender": "Sender Name",
+    "message": "Custom Message",
+    "useDefault": "Use Default",
+    "template": "Card Template",
+    "palette": "Accent Palette",
+    "decorations": "Decorations",
+    "downloadPng": "Download PNG",
+    "copyGreeting": "Copy Text",
+    "share": "Share Link",
+    "downloaded": "PNG downloaded!",
+    "copiedGreeting": "Greeting copied!",
+    "copiedLink": "Shareable URL copied!",
+    "actionFailed": "Action failed.",
+    "templates": {
+      "classic": "Classic Christmas",
+      "golden": "Golden Christmas",
+      "village": "Snowy Village",
+      "santa": "Santa's Journey",
+      "aurora": "Aurora Night",
+      "newyear": "New Year 2027"
+    },
+    "decor": {
+      "snowfall": "Snowfall",
+      "stars": "Golden Stars",
+      "border": "Border",
+      "bokeh": "Bokeh Glow"
+    }
+  },
+  "final": {
+    "attic": {
+      "tutorial": "Flip attic memory cards to match all 8 festive pairs and restore every seasonal memory!",
+      "summary": "Restored all 8 memories in {{moves}} moves"
+    },
+    "cabin": {
+      "hint": "Customize your cozy wooden cabin: time of day, fireplace glow, fairy lights, and window snow.",
+      "timeOfDay": "Time of Day",
+      "fireColor": "Fireplace Glow",
+      "warmth": "Warmth",
+      "lights": "Fairy Lights",
+      "snow": "Window Snow",
+      "times": {
+        "twilight": "Twilight",
+        "night": "Night",
+        "dawn": "Dawn"
+      }
+    },
+    "wishing": {
+      "hint": "Write a wish, gratitude note, or New Year resolution and release it as a glowing floating lantern.",
+      "placeholder": "Write your message...",
+      "release": "Release Lantern",
+      "types": {
+        "wish": "Wish",
+        "gratitude": "Gratitude",
+        "resolution": "2027 Goal"
+      }
+    },
+    "market": {
+      "tutorial": "Use virtual coins (no real payments!) to buy every item on your gift list, then wrap them in festive paper.",
+      "listTitle": "Gift Shopping List",
+      "virtualCoins": "coins",
+      "buy": "Buy",
+      "wrap": "Wrap Gift",
+      "wrapped": "Wrapped",
+      "paper": "Paper:",
+      "summary": "All gifts wrapped! {{coins}} virtual coins remaining",
+      "items": {
+        "scarf": "Wool Scarf",
+        "mug": "Cocoa Mug",
+        "bear": "Plush Bear",
+        "cookie": "Cookie Box",
+        "star": "Star Charm",
+        "gloves": "Mittens"
+      }
+    },
+    "stars": {
+      "hint": "Tap one star, then another to draw constellation lines across the night sky. Name and export your creation!",
+      "nameLabel": "Constellation Name",
+      "namePlaceholder": "e.g. Winter Fox",
+      "color": "Line Color"
+    }
+  },
+  "action": {
+    "start": "Start Game",
+    "pause": "Pause",
+    "resume": "Resume",
+    "restart": "Restart",
+    "playAgain": "Play Again",
+    "pausedTitle": "Game Paused",
+    "completeTitle": "Well Played!",
+    "difficulty": {
+      "easy": "Easy",
+      "normal": "Normal",
+      "hard": "Hard"
+    },
+    "snowball": {
+      "tutorial": "Tap or click rolling snow boulders before they reach the bottom. Golden boulders grant bonus points and combos multiply your score!",
+      "summary": "Accuracy: {{accuracy}}% ({{hits}}/{{shots}} hits)"
+    },
+    "lanterns": {
+      "tutorial": "Explore the winter forest (WASD/Arrows or D-pad) to collect all 6 missing lanterns, then enter the glowing golden shrine!",
+      "summary": "Collected {{count}}/6 missing lanterns"
+    },
+    "sleigh": {
+      "tutorial": "Steer with Left/Right (A/D), accelerate with Up (W), brake with Down (S). Hit cyan boost pads and finish 3 laps first!",
+      "summary": "Finished 3 laps in {{time}}s",
+      "tracks": {
+        "starshine": "Starshine Circuit",
+        "aurora": "Aurora Ridge",
+        "candy": "Candy Canyon"
+      }
+    },
+    "skyline": {
+      "tutorial": "Move with A/D (or Arrows) and jump with Space across snowy islands. Collect snowflakes, reach checkpoints, and clear both stages!",
+      "summary": "Stages cleared with {{score}} points"
+    },
+    "reflex": {
+      "tutorial": "Watch the illuminated ice tiles flash in order, then tap them in the exact same sequence. Speed increases each round!",
+      "watch": "Watch the sequence...",
+      "yourTurn": "Your turn — tap the tiles!",
+      "summary": "Reached Round {{round}}"
+    },
+    "airdrop": {
+      "tutorial": "Fly above the village! Adjust altitude with W/S (or Up/Down) and press Space or tap Drop to deliver gifts into marked chimneys despite the wind.",
+      "drop": "Drop Gift",
+      "summary": "Delivered {{delivered}} gifts · Accuracy: {{accuracy}}%"
+    }
+  },
+  "studio": {
+    "backToVillage": "Village",
+    "save": "Save",
+    "share": "Share",
+    "reset": "Reset",
+    "undo": "Undo",
+    "savedToast": "Progress saved!",
+    "exportedToast": "PNG exported!",
+    "copiedToast": "Share link copied!",
+    "resetToast": "Studio reset.",
+    "exportFailed": "Action failed.",
+    "crystal": {
+      "hint": "Tap or click anywhere on the stone terrace to plant a glowing crystal seed.",
+      "color": "Crystal Color",
+      "pattern": "Growth Pattern",
+      "branches": "Branches",
+      "glow": "Glow Intensity",
+      "count": "{{count}} crystals planted",
+      "patterns": {
+        "spire": "Spire",
+        "cluster": "Cluster",
+        "lotus": "Lotus"
+      }
+    },
+    "gingerbread": {
+      "hint": "Click the board to place modular gingerbread pieces. Toggle snap or rotate anytime.",
+      "parts": "Building Pieces",
+      "frosting": "Frosting & Candy Color",
+      "snap": "Grid Snap",
+      "types": {
+        "wall": "Wall",
+        "roof": "Roof",
+        "window": "Window",
+        "door": "Door",
+        "candy": "Candy",
+        "candycane": "Candy Cane"
+      }
+    },
+    "tree": {
+      "hint": "Click on the tree to hang decorations, or click the base to place gifts.",
+      "treeColor": "Tree Color",
+      "decorations": "Decorations",
+      "accentColor": "Color",
+      "wishes": "Holiday Wishes",
+      "wishPlaceholder": "Write a wish...",
+      "types": {
+        "ornament": "Bauble",
+        "star": "Star",
+        "ribbon": "Ribbon",
+        "light": "Light",
+        "candycane": "Cane",
+        "gift": "Gift"
+      }
+    },
+    "aurora": {
+      "hint": "Drag across the night sky to paint shimmering northern lights ribbons.",
+      "color": "Aurora Color",
+      "width": "Ribbon Width",
+      "glow": "Glow Effect"
+    },
+    "ice": {
+      "hint": "Add translucent ice shapes, tap one to select, then scale, lift, or rotate.",
+      "shapes": "Ice Shapes",
+      "addShape": "Add Shape",
+      "material": "Ice Material",
+      "scale": "Scale",
+      "height": "Height",
+      "rotate": "Rotate",
+      "deleteSelected": "Remove Shape",
+      "types": {
+        "box": "Cube",
+        "octahedron": "Diamond",
+        "pyramid": "Pyramid",
+        "cylinder": "Pillar",
+        "torus": "Ring",
+        "icosahedron": "Crystal"
+      },
+      "materials": {
+        "crystal": "Clear",
+        "frosted": "Frosted",
+        "glacial": "Glacial",
+        "prism": "Prism"
+      }
+    },
+    "snowglobe": {
+      "hint": "Tap inside the snow globe to place miniatures, then shake to start a flurry!",
+      "miniatures": "Miniatures",
+      "shake": "Shake Snow Globe",
+      "intensity": "Snow Intensity",
+      "types": {
+        "house": "House",
+        "tree": "Tree",
+        "train": "Train",
+        "snowman": "Snowman",
+        "mountain": "Mountain"
+      }
+    }
+  },
+  "world": {
+    "introTitle": "Merry Christmas 2026",
+    "introSubtitle": "Happy New Year 2027",
+    "skipIntro": "Skip Intro",
+    "enterVillage": "Enter the Village",
+    "replayIntro": "Replay Intro",
+    "openCatalog": "24 Experiences",
+    "closeCatalog": "Back to 3D World",
+    "dragHint": "Drag to orbit · Scroll to zoom",
+    "qualityLabel": "Graphics",
+    "featuredExperiences": "Nearby Experiences",
+    "tour": "Tour",
+    "close": "Close",
+    "controls": {
+      "desktopHint": "WASD / Arrows: Move · Shift: Run · Space: Jump · E: Interact · Drag: Camera · M: Map",
+      "joystick": "Virtual Joystick",
+      "jump": "Jump",
+      "interact": "Interact",
+      "wave": "Wave",
+      "celebrate": "Celebrate"
+    },
+    "portal": {
+      "unlocked": "Unlocked",
+      "locked": "Locked",
+      "unavailableDev": "Unavailable (In Development)",
+      "unavailableBtn": "Coming Soon",
+      "previewBlueprint": "Blueprint"
+    },
+    "map": {
+      "button": "Map (M)",
+      "title": "Christmasverse World Map",
+      "subtitle": "Click any portal to teleport Lumi nearby or pick a district.",
+      "jumpDistrict": "Jump to District",
+      "legendLumi": "Yellow dot: Lumi's live position",
+      "legendPortal": "Numbered pins: 24 magical portals (Green = completed)"
+    },
+    "calendar": {
+      "button": "Advent",
+      "title": "Advent Calendar Directory (24 Experiences)",
+      "allUnlocked": "All 24 experiences unlocked after December 24, 2026",
+      "unlocking": "Daily advent unlocks Dec 1–24, 2026"
+    },
+    "districts": {
+      "overview": {
+        "name": "Overview",
+        "description": "See the entire starlit Christmasverse 2026 miniature village glowing beneath the northern lights."
+      },
+      "starshine-plaza": {
+        "name": "Starshine Plaza",
+        "description": "Gathered around the giant decorated Christmas tree, golden stars, wrapped presents, and cozy wooden houses."
+      },
+      "toymakers-district": {
+        "name": "Toymakers District",
+        "description": "Visit Santa's smoking timber workshop and browse festive stalls along the glowing Christmas market."
+      },
+      "frosty-forest": {
+        "name": "Frosty Forest",
+        "description": "Snow-dusted pine groves, peaceful lantern paths, and friendly snowmen tucked beneath the peaks."
+      },
+      "snow-adventure-park": {
+        "name": "Snow Adventure Park",
+        "description": "Giant striped candy canes, sledding slopes, cheerful snowmen, and gift-filled winter play zones."
+      },
+      "aurora-lake": {
+        "name": "Aurora Lake",
+        "description": "A shimmering frozen lake and lantern-lit pier reflecting the undulating northern lights overhead."
+      },
+      "santas-mountain": {
+        "name": "Santa's Mountain",
+        "description": "Towering snowy peaks crowned with a glowing summit beacon where Santa and his reindeer soar."
+      }
+    }
+  },
+  "experiences": {
+    "frostlight-village": {
+      "title": "Crystal Garden",
+      "description": "Plant magical crystal seeds with procedural growth, colors, branching patterns, and animated glow."
+    },
+    "sleigh-rush": {
+      "title": "Sleigh Rush",
+      "description": "Soar above frosted rooftops and dodge chimneys in a brisk arcade flight."
+    },
+    "snowflake-studio": {
+      "title": "Snowflake Studio",
+      "description": "Craft symmetrical procedural ice crystals and export your winter designs."
+    },
+    "gingerbread-architect": {
+      "title": "Gingerbread Architect",
+      "description": "Build and decorate cozy gingerbread cottages with icing and candy trim."
+    },
+    "ornament-forge": {
+      "title": "Magic Christmas Tree",
+      "description": "Customize a 3D tree with ornaments, stars, ribbons, lights, gifts, and personalized wishes."
+    },
+    "aurora-melody": {
+      "title": "Snowball Defender",
+      "description": "Aim and shatter rolling snow boulders with combos, accuracy tracking, and golden targets."
+    },
+    "ice-skating-rink": {
+      "title": "Lost Lanterns",
+      "description": "Explore a glowing 3D winter forest to collect 6 missing lanterns and ignite the shrine."
+    },
+    "gift-drop-precision": {
+      "title": "Polar Sleigh Cup",
+      "description": "Race AI opponents across 3 festive tracks with boost pads, steering, and 3-lap timing."
+    },
+    "snowman-sculptor": {
+      "title": "Aurora Painter",
+      "description": "Paint glowing northern lights ribbons across an interactive arctic night sky."
+    },
+    "lantern-drift": {
+      "title": "Lantern Drift",
+      "description": "Release warm paper lanterns into a calm arctic twilight river."
+    },
+    "polar-express-switch": {
+      "title": "Polar Express Switch",
+      "description": "Flip rail junctions in time to route miniature holiday trains home."
+    },
+    "cookie-rhythm-bakery": {
+      "title": "Cookie Rhythm Bakery",
+      "description": "Frost, stamp, and plate holiday cookies to an upbeat winter groove."
+    },
+    "reindeer-obstacle-run": {
+      "title": "Snowman Skyline",
+      "description": "Jump across snowy floating islands, hit checkpoints, and gather sparkling snowflakes."
+    },
+    "fireplace-ambience": {
+      "title": "Frozen Reflex",
+      "description": "Memorize and tap illuminated ice tiles in order as speed escalates each round."
+    },
+    "snowball-duel": {
+      "title": "The Memory Attic",
+      "description": "Discover matching festive keepsakes to restore all 8 illustrated seasonal memories."
+    },
+    "winter-constellations": {
+      "title": "Present Airdrop",
+      "description": "Fly over a snowy village and drop presents accurately into marked chimneys through wind."
+    },
+    "pine-tree-trimmer": {
+      "title": "Ice Sculpture Studio",
+      "description": "Sculpt translucent geometric ice art with scaling, rotation, and custom materials."
+    },
+    "frost-crystals-lab": {
+      "title": "Pocket Snow World",
+      "description": "Build an interactive snow globe with houses, trees, trains, snowmen, and virtual shaking."
+    },
+    "elven-workshop-sort": {
+      "title": "Elven Workshop Sort",
+      "description": "Organize fast-moving conveyor toys into matching festive gift crates."
+    },
+    "northern-lights-flight": {
+      "title": "Cozy Cabin Simulator",
+      "description": "Customize lighting, fireplace glow, window snow, and time of day in a 3D wooden cabin."
+    },
+    "hot-cocoa-alchemy": {
+      "title": "Wishing Forest",
+      "description": "Transform wishes, gratitude notes, and 2027 goals into glowing floating sky lanterns."
+    },
+    "bells-sequencer": {
+      "title": "Christmas Market Quest",
+      "description": "Explore festive stalls, buy items with virtual coins, and wrap your holiday gift list."
+    },
+    "igloo-shadow-theater": {
+      "title": "Magic of the Stars",
+      "description": "Connect bright stars into custom constellations, name them, and export as PNG."
+    },
+    "midnight-countdown": {
+      "title": "Christmas Grand Finale",
+      "description": "Cinematic celebration with the giant tree, aurora, flying Santa, snowfall, and fireworks."
+    }
+  }
+}

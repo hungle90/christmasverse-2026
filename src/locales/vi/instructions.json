@@ -1,0 +1,6 @@
+{
+  "desktopControls": "WASD / Mũi tên: Di chuyển · Shift: Chạy · Space: Nhảy · E: Tương tác · Kéo chuột: Xoay camera · M: Bản đồ",
+  "mobileControls": "Cần ảo để di chuyển, chạm nút Nhảy và Tương tác bên phải, vuốt nền để xoay camera.",
+  "skipIntro": "Bỏ qua mở đầu",
+  "startTour": "Tham quan tự động"
+}

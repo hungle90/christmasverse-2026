@@ -1,0 +1,598 @@
+{
+  "app": {
+    "name": "Christmasverse 2026",
+    "tagline": "24 mini-game & trải nghiệm Giáng sinh sáng tạo nguyên bản",
+    "badge": "Phiên bản 2026 · WebGPU + WebGL"
+  },
+  "nav": {
+    "hub": "Vũ trụ",
+    "cards": "Thiệp chúc",
+    "collection": "Bộ sưu tập",
+    "settings": "Cài đặt",
+    "backToHub": "Quay lại Vũ trụ"
+  },
+  "hero": {
+    "title": "Vũ trụ Đêm Sao với 24 Điều Kỳ Diệu Mùa Đông",
+    "subtitle": "Khám phá các mini-game nguyên bản, xưởng nghệ thuật tạo sinh và không gian lễ hội ấm áp — tối ưu cho cả máy tính và điện thoại, không phụ thuộc API trả phí.",
+    "exploreCta": "Khám phá 24 trải nghiệm",
+    "settingsCta": "Tùy chỉnh trải nghiệm",
+    "rendererLabel": "Bộ dựng hình",
+    "progressLabel": "Tiến độ"
+  },
+  "filters": {
+    "all": "Tất cả",
+    "arcade": "Arcade",
+    "creative": "Sáng tạo",
+    "puzzle": "Giải đố",
+    "ambient": "Thư giãn",
+    "searchPlaceholder": "Tìm kiếm trải nghiệm..."
+  },
+  "card": {
+    "day": "Ngày {{day}}",
+    "open": "Vào",
+    "visited": "Đã ghé",
+    "completed": "Hoàn thành",
+    "bestScore": "Kỷ lục: {{score}}",
+    "webgpu": "WebGPU",
+    "status": {
+      "planned": "Sẵn sàng kiến trúc",
+      "prototype": "Thử nghiệm",
+      "ready": "Chơi ngay"
+    }
+  },
+  "difficulty": {
+    "easy": "Dễ",
+    "medium": "Vừa",
+    "hard": "Khó",
+    "sandbox": "Tự do"
+  },
+  "experience": {
+    "notFoundTitle": "Không tìm thấy trải nghiệm",
+    "notFoundDesc": "Chúng tôi không tìm thấy trải nghiệm này trong Christmasverse 2026.",
+    "phaseNoticeTitle": "Khung nền tảng đã sẵn sàng — Lối chơi sắp ra mắt",
+    "phaseNoticeBody": "Trải nghiệm này đã có URL độc lập, cơ chế tải lười (lazy load), lưu tiến độ LocalStorage và Error Boundary riêng. Phần gameplay đầy đủ sẽ được triển khai ở các giai đoạn tiếp theo.",
+    "sdkTitle": "Thông tin Game SDK dùng chung",
+    "sdkVisited": "Đã truy cập",
+    "sdkPlayCount": "Lượt vào",
+    "sdkBestScore": "Điểm cao nhất",
+    "sdkBackend": "Backend đồ họa",
+    "sdkQuality": "Chất lượng đồ họa",
+    "sdkMotion": "Giảm chuyển động",
+    "markComplete": "Thử hoàn thành + Lưu",
+    "playChime": "Thử âm thanh SDK",
+    "resetThis": "Đặt lại tiến độ này",
+    "shareUrl": "URL độc lập",
+    "prev": "Trước",
+    "next": "Tiếp",
+    "yes": "Có",
+    "no": "Không",
+    "none": "—"
+  },
+  "settings": {
+    "title": "Cài đặt",
+    "subtitle": "Tùy chỉnh ngôn ngữ, backend đồ họa, âm thanh, chuyển động và dữ liệu lưu trên trình duyệt.",
+    "language": {
+      "title": "Ngôn ngữ",
+      "desc": "Chuyển đổi giữa Tiếng Việt và Tiếng Anh."
+    },
+    "renderer": {
+      "title": "Backend đồ họa",
+      "desc": "Tự động dùng WebGPU khi trình duyệt hỗ trợ và chuyển về WebGL mượt mà khi cần.",
+      "auto": "Tự động (WebGPU → WebGL)",
+      "webgpu": "Ưu tiên WebGPU",
+      "webgl": "Ép dùng WebGL",
+      "detected": "Backend đang chạy",
+      "reason": "Trạng thái fallback"
+    },
+    "quality": {
+      "title": "Chất lượng hình ảnh",
+      "desc": "Điều chỉnh mật độ hạt tuyết 3D và mức tài nguyên đồ họa.",
+      "low": "Thấp",
+      "medium": "Trung bình",
+      "high": "Cao"
+    },
+    "audio": {
+      "title": "Âm thanh & Chuông lễ hội",
+      "desc": "Âm thanh tổng hợp bằng Web Audio API, không cần tải tệp bên ngoài.",
+      "mute": "Tắt âm",
+      "unmute": "Bật âm",
+      "volume": "Âm lượng",
+      "test": "Nghe thử chuông"
+    },
+    "motion": {
+      "title": "Giảm chuyển động",
+      "desc": "Tạm dừng chuyển động nền 3D và làm dịu hiệu ứng giao diện.",
+      "enabled": "Bật",
+      "disabled": "Tắt"
+    },
+    "data": {
+      "title": "Dữ liệu tiến độ cục bộ",
+      "desc": "Tiến độ được lưu hoàn toàn trong LocalStorage của trình duyệt.",
+      "stats": "Đã ghé {{visited}} · Hoàn thành {{completed}} / 24",
+      "resetProgress": "Xóa toàn bộ tiến độ",
+      "resetSettings": "Đặt lại cài đặt",
+      "resetDone": "Đã xóa dữ liệu cục bộ."
+    }
+  },
+  "errors": {
+    "globalTitle": "Đã có chút trục trặc mùa đông",
+    "globalBody": "Có lỗi không mong muốn xảy ra ở khung ứng dụng. Bạn có thể thử lại hoặc quay về trang chủ.",
+    "experienceTitle": "Trải nghiệm này đã tạm dừng an toàn",
+    "experienceBody": "Một lỗi cô lập đã xảy ra trong trải nghiệm này. Các phần khác của Christmasverse 2026 vẫn hoạt động bình thường.",
+    "contextLostTitle": "Ngữ cảnh đồ họa 3D tạm gián đoạn",
+    "contextLostBody": "Kết nối GPU vừa bị gián đoạn. Hãy tải lại khung cảnh hoặc chuyển sang chế độ WebGL trong Cài đặt.",
+    "retry": "Thử lại",
+    "reload": "Tải lại trang",
+    "home": "Quay về Vũ trụ"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Lạc giữa Cơn Tuyết",
+    "body": "Trang bạn đang tìm không tồn tại trong Christmasverse 2026.",
+    "cta": "Quay lại Vũ trụ"
+  },
+  "footer": {
+    "credit": "Christmasverse 2026 — Vũ trụ mùa đông tương tác nguyên bản.",
+    "privacy": "Không API trả phí · Tiến độ lưu cục bộ trên trình duyệt của bạn."
+  },
+  "extra": {
+    "sleighRush": {
+      "tutorial": "Chạm, nhấn chuột hoặc bấm Space/Lên để giữ xe trượt bay qua giữa các ống khói phủ tuyết!",
+      "summary": "Điểm số: {{score}}"
+    },
+    "snowflake": {
+      "hint": "Điều chỉnh số cánh đối xứng, độ sâu nhánh, góc và màu sắc để tạo tinh thể băng độc nhất.",
+      "symmetry": "Số cánh",
+      "depth": "Độ sâu nhánh",
+      "angle": "Góc nhánh",
+      "randomize": "Mẫu mới"
+    },
+    "lanternDrift": {
+      "hint": "Chạm lên dòng sông đêm để thả những chiếc đèn hoa đăng ấm áp trôi chậm.",
+      "count": "{{count}} đèn đang trôi"
+    },
+    "express": {
+      "tutorial": "Bẻ ghi đường ray (1, 2 hoặc 3) trùng màu với đoàn tàu lễ hội đang lao tới!",
+      "summary": "Điểm tổng kết: {{score}}",
+      "track": "Ray {{num}}"
+    },
+    "cookie": {
+      "tutorial": "Chạm nút làn (1, 2 hoặc 3) đúng lúc bánh quy trượt xuống thanh nướng phía dưới!",
+      "summary": "Điểm nướng bánh: {{score}}"
+    },
+    "sort": {
+      "tutorial": "Phân loại nhanh mỗi món đồ chơi lễ hội vào đúng hộp quà tương ứng!",
+      "summary": "Điểm phân loại: {{score}}",
+      "crates": {
+        "plush": "Thú bông",
+        "music": "Âm nhạc",
+        "magic": "Phép thuật"
+      }
+    }
+  },
+  "collection": {
+    "title": "Bộ Sưu Tập & Tiến Độ",
+    "subtitle": "Theo dõi hồ sơ cá nhân, ngôi sao phép thuật, quả châu, huy hiệu và cây thông riêng của bạn.",
+    "displayName": "Tên hiển thị",
+    "progressTitle": "Hoàn thành {{count}} / 24",
+    "localNote": "Lưu cục bộ có phiên bản trên trình duyệt — không cần đăng ký, không bảng xếp hạng ảo.",
+    "downloadCert": "Tải Chứng Nhận PNG",
+    "myTree": "Cây Thông Của Tôi",
+    "clearTree": "Gỡ hết",
+    "treeHint": "Chọn một quả châu đã mở khóa bên phải rồi nhấn lên cây thông để treo!",
+    "ornamentsTitle": "Quả Châu Sưu Tập (24)",
+    "badgesTitle": "Huy Hiệu Thành Tựu",
+    "recentTitle": "Chơi Gần Đây & Điểm Cao Nhất",
+    "emptyRecent": "Hãy vào hoặc hoàn thành trải nghiệm bất kỳ để lưu lịch sử tại đây.",
+    "confirmReset": "Xác nhận xóa",
+    "badges": {
+      "first-spark": "Tia Sáng Đầu Tiên",
+      "explorer": "Nhà Thám Hiểm",
+      "winter-artist": "Nghệ Sĩ Mùa Đông",
+      "arcade-star": "Nhà Vô Địch",
+      "star-collector": "Sưu Tập Sao",
+      "legend": "Huyền Thoại Noel"
+    }
+  },
+  "greeting": {
+    "title": "Xưởng Thiệp Giáng Sinh & Năm Mới",
+    "subtitle": "Cá nhân hóa, tải ảnh PNG hoặc chia sẻ liên kết mở trực tiếp trên mọi thiết bị.",
+    "language": "Ngôn ngữ thiệp",
+    "recipient": "Tên người nhận",
+    "sender": "Tên người gửi",
+    "message": "Lời chúc tùy chỉnh",
+    "useDefault": "Dùng lời chúc mẫu",
+    "template": "Mẫu thiệp",
+    "palette": "Bảng màu",
+    "decorations": "Trang trí",
+    "downloadPng": "Tải ảnh PNG",
+    "copyGreeting": "Sao chép lời chúc",
+    "share": "Chia sẻ liên kết",
+    "downloaded": "Đã tải ảnh PNG!",
+    "copiedGreeting": "Đã sao chép lời chúc!",
+    "copiedLink": "Đã sao chép liên kết chia sẻ!",
+    "actionFailed": "Thao tác thất bại.",
+    "templates": {
+      "classic": "Giáng sinh cổ điển",
+      "golden": "Giáng sinh vàng kim",
+      "village": "Làng tuyết đêm đông",
+      "santa": "Hành trình ông già Noel",
+      "aurora": "Đêm cực quang",
+      "newyear": "Chúc mừng 2027"
+    },
+    "decor": {
+      "snowfall": "Tuyết rơi",
+      "stars": "Sao vàng",
+      "border": "Viền thiệp",
+      "bokeh": "Ánh sáng bokeh"
+    }
+  },
+  "final": {
+    "attic": {
+      "tutorial": "Lật các thẻ ký ức trên gác mái để ghép đủ 8 cặp vật phẩm Giáng sinh ấm áp!",
+      "summary": "Đã khôi phục đủ 8 ký ức sau {{moves}} lượt"
+    },
+    "cabin": {
+      "hint": "Tùy chỉnh căn nhà gỗ ấm áp: thời điểm trong ngày, ánh lửa lò sưởi, dây đèn và tuyết bên cửa sổ.",
+      "timeOfDay": "Thời điểm",
+      "fireColor": "Màu lửa sưởi",
+      "warmth": "Độ ấm",
+      "lights": "Đèn dây",
+      "snow": "Tuyết rơi",
+      "times": {
+        "twilight": "Hoàng hôn",
+        "night": "Đêm sao",
+        "dawn": "Bình minh"
+      }
+    },
+    "wishing": {
+      "hint": "Viết điều ước, lời biết ơn hoặc mục tiêu năm mới 2027 và thả thành chiếc đèn lồng phát sáng.",
+      "placeholder": "Viết lời nhắn của bạn...",
+      "release": "Thả đèn lồng",
+      "types": {
+        "wish": "Điều ước",
+        "gratitude": "Biết ơn",
+        "resolution": "Mục tiêu 2027"
+      }
+    },
+    "market": {
+      "tutorial": "Dùng xu ảo (không thanh toán thật!) để mua đủ danh sách quà rồi gói bằng giấy lễ hội.",
+      "listTitle": "Danh sách quà cần mua",
+      "virtualCoins": "xu ảo",
+      "buy": "Mua",
+      "wrap": "Gói quà",
+      "wrapped": "Đã gói",
+      "paper": "Giấy gói:",
+      "summary": "Đã gói đủ quà! Còn lại {{coins}} xu ảo",
+      "items": {
+        "scarf": "Khăn len",
+        "mug": "Cốc ca cao",
+        "bear": "Gấu bông",
+        "cookie": "Hộp bánh",
+        "star": "Ngôi sao",
+        "gloves": "Găng tay"
+      }
+    },
+    "stars": {
+      "hint": "Chạm vào một ngôi sao rồi chạm ngôi sao khác để nối thành chòm sao của riêng bạn. Đặt tên và xuất ảnh PNG!",
+      "nameLabel": "Tên chòm sao",
+      "namePlaceholder": "Ví dụ: Cáo Mùa Đông",
+      "color": "Màu đường nối"
+    }
+  },
+  "action": {
+    "start": "Bắt đầu",
+    "pause": "Tạm dừng",
+    "resume": "Tiếp tục",
+    "restart": "Chơi lại",
+    "playAgain": "Chơi lại",
+    "pausedTitle": "Đang tạm dừng",
+    "completeTitle": "Tuyệt vời!",
+    "difficulty": {
+      "easy": "Dễ",
+      "normal": "Vừa",
+      "hard": "Khó"
+    },
+    "snowball": {
+      "tutorial": "Chạm hoặc nhấn vào các tảng tuyết đang lăn trước khi chúng chạm đáy. Tảng vàng mang lại điểm thưởng và combo nhân điểm!",
+      "summary": "Độ chính xác: {{accuracy}}% ({{hits}}/{{shots}} lượt trúng)"
+    },
+    "lanterns": {
+      "tutorial": "Khám phá khu rừng mùa đông (WASD/Mũi tên hoặc phím điều hướng) để nhặt đủ 6 chiếc đèn lồng rồi bước vào đền ánh sáng!",
+      "summary": "Đã thu thập {{count}}/6 đèn lồng thất lạc"
+    },
+    "sleigh": {
+      "tutorial": "Lái bằng Trái/Phải (A/D), tăng tốc bằng Lên (W), phanh bằng Xuống (S). Cán qua ô tăng tốc xanh và hoàn thành 3 vòng!",
+      "summary": "Hoàn thành 3 vòng trong {{time}} giây",
+      "tracks": {
+        "starshine": "Đường đua Ánh Sao",
+        "aurora": "Đỉnh Cực Quang",
+        "candy": "Hẻm Kẹo Ngọt"
+      }
+    },
+    "skyline": {
+      "tutorial": "Di chuyển bằng A/D (hoặc Mũi tên) và nhảy bằng Space qua các đảo tuyết. Nhặt bông tuyết, qua điểm kiểm tra và chinh phục cả 2 màn!",
+      "summary": "Hoàn thành với {{score}} điểm"
+    },
+    "reflex": {
+      "tutorial": "Quan sát thứ tự các ô băng phát sáng rồi chạm lại đúng trình tự. Tốc độ sẽ tăng dần sau mỗi vòng!",
+      "watch": "Hãy ghi nhớ thứ tự...",
+      "yourTurn": "Đến lượt bạn — chạm vào các ô!",
+      "summary": "Đạt tới Vòng {{round}}"
+    },
+    "airdrop": {
+      "tutorial": "Bay qua ngôi làng! Điều chỉnh độ cao bằng W/S (hoặc Lên/Xuống) và nhấn Space hoặc nút Thả Quà để thả trúng ống khói dù có gió.",
+      "drop": "Thả quà",
+      "summary": "Đã giao {{delivered}} quà · Độ chính xác: {{accuracy}}%"
+    }
+  },
+  "studio": {
+    "backToVillage": "Ngôi làng",
+    "save": "Lưu",
+    "share": "Chia sẻ",
+    "reset": "Đặt lại",
+    "undo": "Hoàn tác",
+    "savedToast": "Đã lưu tiến độ!",
+    "exportedToast": "Đã xuất ảnh PNG!",
+    "copiedToast": "Đã sao chép liên kết!",
+    "resetToast": "Đã đặt lại xưởng.",
+    "exportFailed": "Thao tác thất bại.",
+    "crystal": {
+      "hint": "Chạm hoặc nhấn lên sân đá để gieo một hạt tinh thể phát sáng.",
+      "color": "Màu tinh thể",
+      "pattern": "Kiểu mọc nhánh",
+      "branches": "Số nhánh",
+      "glow": "Độ phát sáng",
+      "count": "Đã gieo {{count}} tinh thể",
+      "patterns": {
+        "spire": "Tháp nhọn",
+        "cluster": "Cụm",
+        "lotus": "Hoa sen"
+      }
+    },
+    "gingerbread": {
+      "hint": "Nhấn lên mặt bàn để đặt mảnh bánh gừng. Bật/tắt bắt lưới hoặc xoay bất kỳ lúc nào.",
+      "parts": "Mảnh lắp ghép",
+      "frosting": "Màu kem & kẹo",
+      "snap": "Bắt lưới",
+      "types": {
+        "wall": "Tường",
+        "roof": "Mái nhà",
+        "window": "Cửa sổ",
+        "door": "Cửa ra vào",
+        "candy": "Kẹo",
+        "candycane": "Kẹo gậy"
+      }
+    },
+    "tree": {
+      "hint": "Nhấn lên cây thông để treo phụ kiện, hoặc nhấn xuống đế để đặt hộp quà.",
+      "treeColor": "Màu cây thông",
+      "decorations": "Phụ kiện",
+      "accentColor": "Màu sắc",
+      "wishes": "Lời chúc lễ hội",
+      "wishPlaceholder": "Viết một lời chúc...",
+      "types": {
+        "ornament": "Quả châu",
+        "star": "Ngôi sao",
+        "ribbon": "Ruy băng",
+        "light": "Đèn nháy",
+        "candycane": "Kẹo gậy",
+        "gift": "Hộp quà"
+      }
+    },
+    "aurora": {
+      "hint": "Kéo tay hoặc chuột trên bầu trời đêm để vẽ dải cực quang phát sáng.",
+      "color": "Màu cực quang",
+      "width": "Độ rộng dải",
+      "glow": "Hiệu ứng phát sáng"
+    },
+    "ice": {
+      "hint": "Thêm khối băng trong suốt, nhấn để chọn rồi chỉnh tỷ lệ, độ cao hoặc xoay.",
+      "shapes": "Hình khối băng",
+      "addShape": "Thêm khối",
+      "material": "Chất liệu băng",
+      "scale": "Tỷ lệ",
+      "height": "Độ cao",
+      "rotate": "Xoay",
+      "deleteSelected": "Xóa khối đang chọn",
+      "types": {
+        "box": "Lập phương",
+        "octahedron": "Kim cương",
+        "pyramid": "Kim tự tháp",
+        "cylinder": "Cột trụ",
+        "torus": "Vòng băng",
+        "icosahedron": "Tinh thể"
+      },
+      "materials": {
+        "crystal": "Trong suốt",
+        "frosted": "Băng mờ",
+        "glacial": "Băng hà",
+        "prism": "Lăng kính"
+      }
+    },
+    "snowglobe": {
+      "hint": "Chạm vào bên trong quả cầu để đặt mô hình, sau đó lắc để tạo cơn tuyết rơi!",
+      "miniatures": "Mô hình thu nhỏ",
+      "shake": "Lắc quả cầu tuyết",
+      "intensity": "Cường độ tuyết",
+      "types": {
+        "house": "Nhà gỗ",
+        "tree": "Cây thông",
+        "train": "Tàu hỏa",
+        "snowman": "Người tuyết",
+        "mountain": "Núi tuyết"
+      }
+    }
+  },
+  "world": {
+    "introTitle": "Giáng sinh an lành 2026",
+    "introSubtitle": "Chúc mừng năm mới 2027",
+    "skipIntro": "Bỏ qua mở đầu",
+    "enterVillage": "Vào ngôi làng",
+    "replayIntro": "Xem lại mở đầu",
+    "openCatalog": "24 Trải nghiệm",
+    "closeCatalog": "Quay lại thế giới 3D",
+    "dragHint": "Kéo để xoay · Cuộn để phóng to",
+    "qualityLabel": "Đồ họa",
+    "featuredExperiences": "Trải nghiệm gần đây",
+    "tour": "Tham quan",
+    "close": "Đóng",
+    "controls": {
+      "desktopHint": "WASD / Mũi tên: Di chuyển · Shift: Chạy · Space: Nhảy · E: Tương tác · Kéo: Camera · M: Bản đồ",
+      "joystick": "Cần điều khiển ảo",
+      "jump": "Nhảy",
+      "interact": "Tương tác",
+      "wave": "Vẫy tay",
+      "celebrate": "Ăn mừng"
+    },
+    "portal": {
+      "unlocked": "Đã mở khóa",
+      "locked": "Đang khóa",
+      "unavailableDev": "Tạm khóa (Đang phát triển)",
+      "unavailableBtn": "Sắp ra mắt",
+      "previewBlueprint": "Xem khung"
+    },
+    "map": {
+      "button": "Bản đồ (M)",
+      "title": "Bản đồ Christmasverse",
+      "subtitle": "Chọn bất kỳ cổng nào để đưa Lumi đến gần hoặc nhảy tới phân khu.",
+      "jumpDistrict": "Đi tới phân khu",
+      "legendLumi": "Chấm vàng: Vị trí hiện tại của Lumi",
+      "legendPortal": "Số 1–24: Cổng phép thuật (Xanh = đã hoàn thành)"
+    },
+    "calendar": {
+      "button": "Lịch Advent",
+      "title": "Danh mục Lịch Advent (24 Trải nghiệm)",
+      "allUnlocked": "Toàn bộ 24 trải nghiệm đã mở khóa sau 24/12/2026",
+      "unlocking": "Mở khóa từng ngày từ 01–24/12/2026"
+    },
+    "districts": {
+      "overview": {
+        "name": "Toàn cảnh",
+        "description": "Ngắm trọn ngôi làng thu nhỏ Christmasverse 2026 rực sáng dưới bầu trời cực quang."
+      },
+      "starshine-plaza": {
+        "name": "Quảng trường Ánh Sao",
+        "description": "Quây quần quanh cây thông Noel khổng lồ, ngôi sao vàng, hộp quà và những ngôi nhà gỗ phủ tuyết."
+      },
+      "toymakers-district": {
+        "name": "Khu Thợ Làm Đồ Chơi",
+        "description": "Ghé thăm xưởng làm quà của ông già Noel và dạo quanh khu chợ Giáng sinh ấm áp."
+      },
+      "frosty-forest": {
+        "name": "Rừng Băng Giá",
+        "description": "Những rặng thông phủ tuyết dày, lối đèn lồng yên bình và những người tuyết thân thiện."
+      },
+      "snow-adventure-park": {
+        "name": "Công viên Tuyết Phiêu Lưu",
+        "description": "Kẹo gậy khổng lồ, đồi trượt tuyết, người tuyết vui nhộn và khu vui chơi đầy quà."
+      },
+      "aurora-lake": {
+        "name": "Hồ Cực Quang",
+        "description": "Mặt hồ đóng băng lấp lánh và cầu gỗ đèn lồng phản chiếu dải cực quang rực rỡ trên cao."
+      },
+      "santas-mountain": {
+        "name": "Núi Ông Già Noel",
+        "description": "Những đỉnh núi tuyết hùng vĩ với ngọn hải đăng ấm áp nơi ông già Noel và tuần lộc bay qua."
+      }
+    }
+  },
+  "experiences": {
+    "frostlight-village": {
+      "title": "Vườn Tinh Thể",
+      "description": "Gieo hạt tinh thể phép thuật tự mọc theo thuật toán, tùy chỉnh màu sắc, nhánh và ánh sáng."
+    },
+    "sleigh-rush": {
+      "title": "Đua Xe Trượt Tuyết",
+      "description": "Bay vút qua những mái nhà phủ tuyết và né ống khói trong màn arcade tốc độ."
+    },
+    "snowflake-studio": {
+      "title": "Xưởng Bông Tuyết",
+      "description": "Tạo hình tinh thể băng đối xứng theo thuật toán và lưu thiết kế của riêng bạn."
+    },
+    "gingerbread-architect": {
+      "title": "Kiến Trúc Bánh Gừng",
+      "description": "Xây dựng và trang trí ngôi nhà bánh gừng ấm cúng với kem đường và kẹo ngọt."
+    },
+    "ornament-forge": {
+      "title": "Cây Thông Phép Thuật",
+      "description": "Trang trí cây thông 3D với quả châu, ngôi sao, ruy băng, đèn nháy, quà và lời chúc."
+    },
+    "aurora-melody": {
+      "title": "Xạ Thủ Tuyết",
+      "description": "Ngắm bắn các tảng tuyết đang lăn với chuỗi combo, đo độ chính xác và mục tiêu vàng."
+    },
+    "ice-skating-rink": {
+      "title": "Đèn Lồng Thất Lạc",
+      "description": "Khám phá khu rừng mùa đông 3D để thu thập 6 chiếc đèn lồng và thắp sáng đền thờ."
+    },
+    "gift-drop-precision": {
+      "title": "Cúp Xe Trượt Bắc Cực",
+      "description": "Đua xe trượt tuyết với máy qua 3 đường đua, ô tăng tốc, phanh và tính giờ 3 vòng."
+    },
+    "snowman-sculptor": {
+      "title": "Họa Sĩ Cực Quang",
+      "description": "Vẽ những dải cực quang rực rỡ lung linh trên bầu trời đêm Bắc Cực tương tác."
+    },
+    "lantern-drift": {
+      "title": "Dòng Đèn Hoa Đăng",
+      "description": "Thả những chiếc đèn giấy ấm áp trôi chậm trên dòng sông đêm Bắc Cực."
+    },
+    "polar-express-switch": {
+      "title": "Bẻ Ghi Tàu Bắc Cực",
+      "description": "Điều khiển ray tàu kịp lúc để dẫn đoàn tàu lễ hội tí hon về đúng ga."
+    },
+    "cookie-rhythm-bakery": {
+      "title": "Tiệm Bánh Nhịp Điệu",
+      "description": "Bắt kem, đóng dấu và xếp bánh quy lễ hội theo nhịp nhạc rộn ràng."
+    },
+    "reindeer-obstacle-run": {
+      "title": "Người Tuyết Trên Mây",
+      "description": "Nhảy qua các đảo tuyết lơ lửng, chạm điểm kiểm tra và nhặt bông tuyết lấp lánh."
+    },
+    "fireplace-ambience": {
+      "title": "Phản Xạ Băng Giá",
+      "description": "Ghi nhớ và chạm đúng thứ tự các ô băng phát sáng khi tốc độ tăng dần."
+    },
+    "snowball-duel": {
+      "title": "Gác Mái Ký Ức",
+      "description": "Tìm các vật phẩm Giáng sinh giống nhau để khôi phục 8 ký ức mùa đông ấm áp."
+    },
+    "winter-constellations": {
+      "title": "Thả Quà Trên Không",
+      "description": "Bay qua ngôi làng tuyết và thả quà chính xác vào ống khói giữa làn gió mùa đông."
+    },
+    "pine-tree-trimmer": {
+      "title": "Xưởng Điêu Khắc Băng",
+      "description": "Tạo hình tác phẩm băng trong suốt với tỷ lệ, góc xoay và chất liệu tùy chỉnh."
+    },
+    "frost-crystals-lab": {
+      "title": "Quả Cầu Tuyết Bỏ Túi",
+      "description": "Sắp đặt nhà gỗ, cây thông, tàu hỏa, người tuyết, núi tuyết và lắc cầu tuyết tạo bão tuyết."
+    },
+    "elven-workshop-sort": {
+      "title": "Phân Loại Xưởng Yêu Tinh",
+      "description": "Sắp xếp nhanh đồ chơi trên băng chuyền vào đúng hộp quà lễ hội."
+    },
+    "northern-lights-flight": {
+      "title": "Nhà Gỗ Ấm Áp",
+      "description": "Tùy chỉnh ánh sáng, lò sưởi, tuyết bên cửa sổ và thời điểm trong căn nhà gỗ 3D."
+    },
+    "hot-cocoa-alchemy": {
+      "title": "Khu Rừng Điều Ước",
+      "description": "Biến điều ước, lời biết ơn và mục tiêu 2027 thành đèn lồng bay phát sáng."
+    },
+    "bells-sequencer": {
+      "title": "Chợ Giáng Sinh",
+      "description": "Dạo gian hàng, mua quà bằng xu ảo và tự tay gói những món quà lễ hội."
+    },
+    "igloo-shadow-theater": {
+      "title": "Phép Màu Của Sao",
+      "description": "Nối các vì sao thành chòm sao của riêng bạn, đặt tên và xuất ảnh PNG."
+    },
+    "midnight-countdown": {
+      "title": "Đêm Đại Tiệc Giáng Sinh",
+      "description": "Màn trình diễn 3D với cây thông khổng lồ, cực quang, ông già Noel, tuyết và pháo hoa."
+    }
+  }
+}

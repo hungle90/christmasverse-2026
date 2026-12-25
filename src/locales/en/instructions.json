@@ -1,0 +1,6 @@
+{
+  "desktopControls": "WASD / Arrows: Move · Shift: Run · Space: Jump · E: Interact · Drag: Camera · M: Map",
+  "mobileControls": "Use the virtual joystick to move, Jump and Interact buttons on the right, and swipe to rotate the camera.",
+  "skipIntro": "Skip Intro",
+  "startTour": "Auto Tour"
+}
